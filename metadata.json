@@ -1,0 +1,5 @@
+{
+  "name": "Mood-to-Music AI Playlist Generator",
+  "description": "An AI-powered music curator that generates personalized playlists based on your current mood. Describe how you feel, and the AI will create a playlist to either match your mood or help shift it to a healthier state.",
+  "requestFramePermissions": []
+}
